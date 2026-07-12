@@ -1,0 +1,6 @@
+{
+  "managedIdentityUserAssignedIdentities": "id-",
+  "dashboardGrafana": "amg-",
+  "appAgents": "sre-",
+  "resourcesResourceGroups": "rg-"
+}

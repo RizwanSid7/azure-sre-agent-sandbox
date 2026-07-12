@@ -1,0 +1,10 @@
+.azure/
+.env
+*.env
+!.env.example
+bin/
+obj/
+*.log
+.DS_Store
+
+screenshots-original-private/
